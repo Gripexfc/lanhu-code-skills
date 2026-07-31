@@ -1,0 +1,37 @@
+{
+  "name": "lanhu-to-code",
+  "version": "3.2.0",
+  "description": "根据蓝湖链接或设计稿图片生成高还原度前端代码，并自动识别项目技术栈",
+  "keywords": [
+    "skill",
+    "lanhu",
+    "design-to-code",
+    "pixel-perfect",
+    "frontend",
+    "vue",
+    "react",
+    "uni-app"
+  ],
+  "license": "MIT",
+  "bin": {
+    "lanhu-to-code": "./install.js"
+  },
+  "scripts": {
+    "postinstall": "node install.js",
+    "install-skill": "node install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "scripts/**",
+    "references/**",
+    "install.js"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "optionalDependencies": {
+    "pngjs": "^4.0.0 || ^7.0.0",
+    "pixelmatch": "^6.0.0 || ^7.0.0"
+  },
+  "dependencies": {}
+}
